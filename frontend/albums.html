@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Albums - Music Library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="albums">
+  <nav class="navbar">
+    <h1>Music Library</h1>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="artists.html">Artists</a>
+      <a href="albums.html">Albums</a>
+      <a href="songs.html">Songs</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <h2>Albums</h2>
+
+    <form id="item-form">
+      <input type="hidden" id="item-id">
+
+      <label for="name">Album Name</label>
+      <input type="text" id="name" required>
+
+      <label for="release_year">Release Year</label>
+      <input type="number" id="release_year" required min="1900">
+
+      <label for="listens">Listens</label>
+      <input type="number" id="listens" required min="0">
+
+      <label for="artist_id">Artist ID</label>
+      <input type="number" id="artist_id" required min="1">
+
+      <div class="form-buttons">
+        <button type="submit" id="submit-button">Add Album</button>
+        <button type="button" id="cancel-button" class="secondary-button">Cancel Edit</button>
+      </div>
+    </form>
+
+    <p id="message"></p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Year</th>
+          <th>Listens</th>
+          <th>Artist ID</th>
+          <th>Artist Name</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="table-body"></tbody>
+    </table>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
